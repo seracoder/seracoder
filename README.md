@@ -23,5 +23,5 @@ Skills: Python / JS / REACT / SVELTE/ HTML / CSS
 
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/seracoder)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/dev-dot-to.svg' alt='dev' height='40'>](https://dev.to/seracoder)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/seracoder)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/19412743)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/icloud.svg' alt='website' height='40'>](seracoder.com)  
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=seracoder)](https://github.com/ryo-ma/github-profile-trophy)
+[![trophy](https://trophy.botohost.com/?username=seracoder&theme=onedark)](https://github.com/ryo-ma/github-profile-trophy)
 
